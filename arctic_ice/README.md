@@ -12,7 +12,7 @@ Three simulated years of `examples/earth.toml`, looking at the final year:
 - There is far too much ice. The Norwegian Sea stays frozen even in October, and in April the ice reaches Britain.
 - The ice is too thick (about 3.7 to 4.75 m on average north of 70N) and was still thickening at the end, so this is not a settled climate.
 
-A likely reason is too little ocean heat reaching the north. I have not tested this.
+The project already documents this bias and its cause in [NEXT_STEPS.md](../NEXT_STEPS.md), section 5: by default there is no ocean heat transport, and the ice scheme has no ocean heat under the ice and no limit to its thickness. My run shows the same bias; I did not test the cause myself.
 
 ![Ice thickness, cover and surface temperature](arctic_ice.png)
 
